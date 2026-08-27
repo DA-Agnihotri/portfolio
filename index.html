@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhruv Agnihotri | Java Backend Engineer</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome & Fonts -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Background Grid FX -->
+    <div class="bg-grid"></div>
+
+    <!-- Navigation Header -->
+    <nav class="navbar">
+        <div class="logo">
+            <span class="bracket">&lt;</span>DhruvAgnihotri <span class="badge">JAVA DEV</span><span class="bracket">/&gt;</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#" class="nav-btn active" data-page="home"><i class="fas fa-terminal"></i> // Overview</a></li>
+            <li><a href="#" class="nav-btn" data-page="architecture"><i class="fas fa-sitemap"></i> // Architecture</a></li>
+            <li><a href="#" class="nav-btn" data-page="education"><i class="fas fa-graduation-cap"></i> // Background</a></li>
+            <li><a href="#" class="nav-btn" data-page="contact"><i class="fas fa-paper-plane"></i> // Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Container with Sliding Window Transitions -->
+    <main class="content-wrapper">
+
+        <!-- ================= PAGE 1: HOME ================= -->
+        <section id="home" class="page-section active">
+            <div class="hero-container">
+                <div class="hero-text">
+                    <div class="status-tag"><span class="pulse"></span> Open for Java Developer Opportunities</div>
+                    <h1>Dhruv Agnihotri</h1>
+                    <h2>Java Backend Engineer</h2>
+                    <p class="bio">
+                        Pursuing BCA at <strong>Rama University (2024–2027)</strong>. Specialized in building high-performance server-side applications, RESTful APIs, and relational database systems using <strong>Java, Spring Boot, Servlets, Maven, and MySQL</strong>.
+                    </p>
+
+                    <div class="cta-group">
+                        <a href="#" class="btn btn-primary nav-btn-trigger" data-page="architecture">Explore System Stack <i class="fas fa-arrow-right"></i></a>
+                        <a href="https://github.com/DA-Agnihotri" target="_blank" class="btn btn-secondary"><i class="fab fa-github"></i> GitHub</a>
+                        <a href="https://www.linkedin.com/in/dhruvagnihotri07" target="_blank" class="btn btn-secondary"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                    </div>
+                </div>
+
+                <div class="hero-image-wrapper">
+                    <div class="image-border">
+                        <img src="photo.jpg" alt="Dhruv Agnihotri" class="profile-img">
+                    </div>
+                    <div class="tech-badge badge-java"><i class="fab fa-java"></i> Java SE/EE</div>
+                    <div class="tech-badge badge-spring"><i class="fas fa-leaf"></i> Spring Boot</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= PAGE 2: ARCHITECTURE & TECH STACK ================= -->
+        <section id="architecture" class="page-section">
+            <div class="section-header">
+                <h2>Interactive Backend Architecture</h2>
+                <p>Click or hover over any tier in the system diagram below to inspect the tech stack and implementation details.</p>
+            </div>
+
+            <!-- Interactive Architecture Diagram Container -->
+            <div class="architecture-container">
+                <div class="diagram-flow">
+                    <!-- Component 1: Client -->
+                    <div class="arch-node" data-target="info-client">
+                        <div class="node-icon"><i class="fas fa-desktop"></i></div>
+                        <div class="node-title">Client Tier</div>
+                        <div class="node-subtitle">HTTP / REST Requests</div>
+                    </div>
+
+                    <div class="flow-arrow"><i class="fas fa-long-arrow-alt-right"></i></div>
+
+                    <!-- Component 2: Controller & Servlet -->
+                    <div class="arch-node" data-target="info-web">
+                        <div class="node-icon"><i class="fas fa-server"></i></div>
+                        <div class="node-title">Web Tier</div>
+                        <div class="node-subtitle">Servlets / Spring MVC</div>
+                    </div>
+
+                    <div class="flow-arrow"><i class="fas fa-long-arrow-alt-right"></i></div>
+
+                    <!-- Component 3: Business Logic -->
+                    <div class="arch-node active" data-target="info-service">
+                        <div class="node-icon"><i class="fab fa-java"></i></div>
+                        <div class="node-title">Core Business Tier</div>
+                        <div class="node-subtitle">Java & Spring Boot</div>
+                    </div>
+
+                    <div class="flow-arrow"><i class="fas fa-long-arrow-alt-right"></i></div>
+
+                    <!-- Component 4: Persistence -->
+                    <div class="arch-node" data-target="info-db">
+                        <div class="node-icon"><i class="fas fa-database"></i></div>
+                        <div class="node-title">Database Tier</div>
+                        <div class="node-subtitle">JDBC / MySQL</div>
+                    </div>
+                </div>
+
+                <!-- Dynamic Detail Panel -->
+                <div class="architecture-details">
+                    <div id="info-client" class="arch-info-card">
+                        <h3><i class="fas fa-desktop"></i> Client Layer (HTTP & APIs)</h3>
+                        <p>Communicates with backend services using standard RESTful APIs and JSON payloads.</p>
+                        <ul>
+                            <li><strong>Protocols:</strong> HTTP/HTTPS, JSON Data Exchange</li>
+                            <li><strong>Integration:</strong> Postman testing, frontend connection readiness</li>
+                        </ul>
+                    </div>
+
+                    <div id="info-web" class="arch-info-card">
+                        <h3><i class="fas fa-server"></i> Web & Servlet Tier</h3>
+                        <p>Handles incoming requests, sessions, and routing logic before hitting core business services.</p>
+                        <ul>
+                            <li><strong>Technologies:</strong> Java Servlets, Request Dispatching</li>
+                            <li><strong>Frameworks:</strong> Spring MVC, REST Controllers</li>
+                        </ul>
+                    </div>
+
+                    <div id="info-service" class="arch-info-card active">
+                        <h3><i class="fab fa-java"></i> Business Logic & Spring Boot</h3>
+                        <p>The core engine where application rules, dependency injection, and data transformations take place.</p>
+                        <ul>
+                            <li><strong>Language Core:</strong> Java (OOPs, Collections, Multithreading)</li>
+                            <li><strong>Frameworks & Tools:</strong> Spring Boot, Dependency Injection, Maven Build Tool</li>
+                        </ul>
+                    </div>
+
+                    <div id="info-db" class="arch-info-card">
+                        <h3><i class="fas fa-database"></i> Data Access & Persistence Tier</h3>
+                        <p>Manages structured data storage, transaction management, and relational database queries.</p>
+                        <ul>
+                            <li><strong>Database:</strong> MySQL</li>
+                            <li><strong>Connectivity:</strong> JDBC Drivers, DAO pattern implementation</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= PAGE 3: EDUCATION & ACADEMICS ================= -->
+        <section id="education" class="page-section">
+            <div class="section-header">
+                <h2>Background & Academic Track Record</h2>
+                <p>Academic performance, semester breakdown, and coursework history.</p>
+            </div>
+
+            <div class="timeline">
+                <!-- BCA Degree -->
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="date-badge">2024 - 2027 (4 Semesters Completed)</span>
+                        <h3>Bachelor of Computer Applications (BCA)</h3>
+                        <h4>Rama University</h4>
+                        <p class="degree-info">Specializing in Java Backend Development, Database Management, and Software Engineering.</p>
+                        
+                        <!-- Toggle Button -->
+                        <button class="toggle-details-btn" onclick="toggleDrawer('bca-details', this)">
+                            <i class="fas fa-plus-circle"></i> View Academic Details
+                        </button>
+
+                        <!-- Expandable Inline Drawer -->
+                        <div id="bca-details" class="academic-drawer">
+                            <div class="drawer-inner">
+                                <!-- Semester SGPA Summary -->
+                                <div class="sgpa-container">
+                                    <span class="sgpa-label"><i class="fas fa-chart-line"></i> Semester SGPA Performance:</span>
+                                    <div class="sgpa-grid">
+                                        <div class="sgpa-badge">
+                                            <span class="sem">Sem 1</span>
+                                            <span class="score">8.19 SGPA</span>
+                                        </div>
+                                        <div class="sgpa-badge">
+                                            <span class="sem">Sem 2</span>
+                                            <span class="score">8.19 SGPA</span>
+                                        </div>
+                                        <div class="sgpa-badge">
+                                            <span class="sem">Sem 3</span>
+                                            <span class="score">8.81 SGPA</span>
+                                        </div>
+                                        <div class="sgpa-badge highlight">
+                                            <span class="sem">Sem 4</span>
+                                            <span class="score">9.19 SGPA</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Detailed Coursework per Semester -->
+                                <div class="sem-detail-block">
+                                    <h5 class="sem-title"><i class="fas fa-book-open"></i> Semester 1 (8.19 SGPA)</h5>
+                                    <p><strong>Theory:</strong> Programming in C, Digital Electronics & Computer Organization, Computer Fundamental & Office Automation, Fundamentals of Mathematics, Professional Communication, Principles of Management</p>
+                                    <p><strong>Practicals:</strong> C Programming Lab, Office Automation Lab, Digital Electronics & Computer Organization Lab, Professional Communication Lab</p>
+                                </div>
+
+                                <div class="sem-detail-block">
+                                    <h5 class="sem-title"><i class="fas fa-book-open"></i> Semester 2 (8.19 SGPA)</h5>
+                                    <p><strong>Theory:</strong> Java Programming, Data Structures & Algorithm, Operating System & Fundamentals, Web Technology, Environment Studies, Computer Aided Numerical Methods</p>
+                                    <p><strong>Practicals:</strong> Java Programming Lab, Data Structures & Algorithm Lab, Operating System & Fundamentals Lab, Web Technology Lab</p>
+                                </div>
+
+                                <div class="sem-detail-block">
+                                    <h5 class="sem-title"><i class="fas fa-book-open"></i> Semester 3 (8.81 SGPA)</h5>
+                                    <p><strong>Theory:</strong> Database Management System, Discrete Structure, Software Engineering, Data Analytics Using Python, Distributed Operating System, Verbal Ability</p>
+                                    <p><strong>Practicals:</strong> Advance Java Programming Lab, Database Management System Lab, Software Engineering Lab, Python Lab</p>
+                                </div>
+
+                                <div class="sem-detail-block">
+                                    <h5 class="sem-title"><i class="fas fa-book-open"></i> Semester 4 (9.19 SGPA)</h5>
+                                    <p><strong>Theory:</strong> PHP & Perl Programming, Computer Networks, Computer Graphics, Foundation of AI & ML, Cloud Computing, Human Resource Management</p>
+                                    <p><strong>Practicals:</strong> PHP Programming Lab, Computer Networks Lab, AI & ML Lab, R Programming Lab</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DCA Course (No Drawer as per instructions) -->
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="date-badge">Oct 2023 - Mar 2024</span>
+                        <h3>Diploma in Computer Applications (DCA)</h3>
+                        <h4>Saurabh Institute of Technologies</h4>
+                        <p>Completed 6-month specialized diploma covering essential computer applications, software basics, and logic development.</p>
+                    </div>
+                </div>
+
+                <!-- 12th Standard -->
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="date-badge">Passed 2024</span>
+                        <h3>Senior Secondary (12th Standard)</h3>
+                        <h4>SGNK Vidya Mandir Inter College (UP Board)</h4>
+                        
+                        <button class="toggle-details-btn" onclick="toggleDrawer('12th-details', this)">
+                            <i class="fas fa-plus-circle"></i> View Academic Details
+                        </button>
+
+                        <div id="12th-details" class="academic-drawer">
+                            <div class="drawer-inner">
+                                <div class="marks-badge">
+                                    <i class="fas fa-award"></i> Aggregate Score: <strong>70%</strong>
+                                </div>
+                                <div class="detail-line">
+                                    <strong>Stream:</strong> Science Stream with Mathematics (PCM)
+                                </div>
+                                <div class="detail-line">
+                                    <strong>Board:</strong> Uttar Pradesh State Board of High School and Intermediate Education
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 10th Standard -->
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="date-badge">Passed 2022</span>
+                        <h3>Secondary Schooling (10th Standard)</h3>
+                        <h4>SGNK Vidya Mandir Inter College (UP Board)</h4>
+                        
+                        <button class="toggle-details-btn" onclick="toggleDrawer('10th-details', this)">
+                            <i class="fas fa-plus-circle"></i> View Academic Details
+                        </button>
+
+                        <div id="10th-details" class="academic-drawer">
+                            <div class="drawer-inner">
+                                <div class="marks-badge">
+                                    <i class="fas fa-award"></i> Aggregate Score: <strong>81%</strong>
+                                </div>
+                                <div class="detail-line">
+                                    <strong>Board:</strong> Uttar Pradesh State Board of High School and Intermediate Education
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= PAGE 4: CONTACT ================= -->
+        <section id="contact" class="page-section">
+            <div class="section-header">
+                <h2>Get In Touch</h2>
+                <p>Have an entry-level Java opportunity, internship, or technical query? Send a message directly.</p>
+            </div>
+
+            <div class="contact-box">
+                <div class="contact-details">
+                    <div class="contact-card">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <span>Email</span>
+                            <strong>dadhruv4@gmail.com</strong>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fab fa-linkedin"></i>
+                        <div>
+                            <span>LinkedIn</span>
+                            <strong><a href="https://www.linkedin.com/in/dhruvagnihotri07" target="_blank" style="color: inherit; text-decoration: none;">dhruvagnihotri07</a></strong>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fab fa-github"></i>
+                        <div>
+                            <span>GitHub</span>
+                            <strong><a href="https://github.com/DA-Agnihotri" target="_blank" style="color: inherit; text-decoration: none;">DA-Agnihotri</a></strong>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <span>Location</span>
+                            <strong>Kanpur, UP, India</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent successfully!');">
+                    <div class="input-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="input-group">
+                        <textarea rows="5" placeholder="Your Message..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Direct Message <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </section>
+
+        <section id="projects" class="projects-section">
+  <h2 class="section-title">Featured Projects</h2>
+
+  <div class="projects-grid">
+    <!-- Project 1: E-Commerce Microservices -->
+    <div class="project-card">
+      <div class="project-header">
+        <h3 class="project-title">E-Commerce Microservices</h3>
+        <span class="project-badge">Distributed Architecture</span>
+      </div>
+      
+      <p class="project-desc">
+        A scalable backend system engineered using microservices architecture to manage e-commerce workflows. 
+        Features RESTful APIs for service communication, secured with Spring Security and JWT token authorization. 
+        Uses Spring Data JPA and Hibernate for database interactions with MySQL, built using Maven, and tested via Postman.
+      </p>
+
+      <div class="project-tech">
+        <span class="tech-tag">Java</span>
+        <span class="tech-tag">Spring Boot</span>
+        <span class="tech-tag">Microservices</span>
+        <span class="tech-tag">REST API</span>
+        <span class="tech-tag">Spring Data JPA</span>
+        <span class="tech-tag">Hibernate</span>
+        <span class="tech-tag">MySQL</span>
+        <span class="tech-tag">Spring Security</span>
+        <span class="tech-tag">JWT</span>
+        <span class="tech-tag">Maven</span>
+        <span class="tech-tag">Git</span>
+        <span class="tech-tag">GitHub</span>
+        <span class="tech-tag">Postman</span>
+      </div>
+
+      <div class="project-actions">
+        <a href="https://github.com/DA-Agnihotri/E-Commerce-Microservices" target="_blank" rel="noopener noreferrer" class="project-btn">
+          <span>🐙</span> View on GitHub
+        </a>
+      </div>
+    </div>
+
+    <!-- Project 2: Student Management System (SMS) -->
+    <div class="project-card">
+      <div class="project-header">
+        <h3 class="project-title">Student Management System</h3>
+        <span class="project-badge">Enterprise Web App</span>
+      </div>
+      
+      <p class="project-desc">
+        A full-stack enterprise web application built to modernize educational administration and record-keeping. 
+        Engineered using Spring Boot and Spring MVC architecture to deliver reliable HTTP routing and business logic. 
+        Leverages Hibernate ORM and MySQL for database interaction, and uses Thymeleaf to render dynamic UI pages.
+      </p>
+
+      <div class="project-tech">
+        <span class="tech-tag">Java</span>
+        <span class="tech-tag">Spring Boot</span>
+        <span class="tech-tag">Spring MVC</span>
+        <span class="tech-tag">Hibernate</span>
+        <span class="tech-tag">MySQL</span>
+        <span class="tech-tag">Thymeleaf</span>
+        <span class="tech-tag">Maven</span>
+      </div>
+
+      <div class="project-actions">
+        <a href="https://github.com/DA-Agnihotri/Student-Management-System" target="_blank" rel="noopener noreferrer" class="project-btn">
+          <span>🐙</span> View on GitHub
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
